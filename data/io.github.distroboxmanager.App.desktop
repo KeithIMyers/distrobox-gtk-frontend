@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Distrobox Manager
+GenericName=Container Manager
+Comment=Create and manage Distrobox containers
+Exec=distrobox-manager
+Icon=io.github.distroboxmanager.App
+Terminal=false
+Categories=System;Utility;GTK;
+Keywords=distrobox;container;podman;docker;linux;
+StartupNotify=true
+StartupWMClass=io.github.distroboxmanager.App
